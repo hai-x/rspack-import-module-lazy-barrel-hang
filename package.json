@@ -1,0 +1,13 @@
+{
+  "name": "rspack-import-module-lazy-barrel-hang",
+  "private": true,
+  "type": "module",
+  "sideEffects": false,
+  "scripts": {
+    "build": "rspack build"
+  },
+  "devDependencies": {
+    "@rspack/cli": "2.4.0-beta.0",
+    "@rspack/core": "2.4.0-beta.0"
+  }
+}
